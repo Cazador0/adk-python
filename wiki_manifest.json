@@ -1,0 +1,5084 @@
+[
+  {
+    "path": ".",
+    "tier": "docs",
+    "files": 3087,
+    "code_files": 2311,
+    "wiki_file": "WIKI.md"
+  },
+  {
+    "path": ".agents",
+    "tier": "config",
+    "files": 63,
+    "code_files": 2,
+    "wiki_file": ".agents/WIKI.md"
+  },
+  {
+    "path": ".agents/skills/adk-agent-builder",
+    "tier": "docs",
+    "files": 18,
+    "code_files": 0,
+    "wiki_file": ".agents/skills/adk-agent-builder/WIKI.md"
+  },
+  {
+    "path": ".agents/skills/adk-agent-builder/references",
+    "tier": "docs",
+    "files": 17,
+    "code_files": 0,
+    "wiki_file": ".agents/skills/adk-agent-builder/references/WIKI.md"
+  },
+  {
+    "path": ".agents/skills/adk-architecture",
+    "tier": "docs",
+    "files": 15,
+    "code_files": 0,
+    "wiki_file": ".agents/skills/adk-architecture/WIKI.md"
+  },
+  {
+    "path": ".agents/skills/adk-architecture/references",
+    "tier": "docs",
+    "files": 14,
+    "code_files": 0,
+    "wiki_file": ".agents/skills/adk-architecture/references/WIKI.md"
+  },
+  {
+    "path": ".agents/skills/adk-debug",
+    "tier": "docs",
+    "files": 6,
+    "code_files": 0,
+    "wiki_file": ".agents/skills/adk-debug/WIKI.md"
+  },
+  {
+    "path": ".agents/skills/adk-debug/references",
+    "tier": "docs",
+    "files": 5,
+    "code_files": 0,
+    "wiki_file": ".agents/skills/adk-debug/references/WIKI.md"
+  },
+  {
+    "path": ".agents/skills/adk-git",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": ".agents/skills/adk-git/WIKI.md"
+  },
+  {
+    "path": ".agents/skills/adk-review",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": ".agents/skills/adk-review/WIKI.md"
+  },
+  {
+    "path": ".agents/skills/adk-sample-creator",
+    "tier": "docs",
+    "files": 2,
+    "code_files": 0,
+    "wiki_file": ".agents/skills/adk-sample-creator/WIKI.md"
+  },
+  {
+    "path": ".agents/skills/adk-sample-creator/references",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": ".agents/skills/adk-sample-creator/references/WIKI.md"
+  },
+  {
+    "path": ".agents/skills/adk-setup",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": ".agents/skills/adk-setup/WIKI.md"
+  },
+  {
+    "path": ".agents/skills/adk-style",
+    "tier": "docs",
+    "files": 11,
+    "code_files": 0,
+    "wiki_file": ".agents/skills/adk-style/WIKI.md"
+  },
+  {
+    "path": ".agents/skills/adk-style/references",
+    "tier": "docs",
+    "files": 10,
+    "code_files": 0,
+    "wiki_file": ".agents/skills/adk-style/references/WIKI.md"
+  },
+  {
+    "path": ".agents/skills/adk-unit-design",
+    "tier": "docs",
+    "files": 2,
+    "code_files": 0,
+    "wiki_file": ".agents/skills/adk-unit-design/WIKI.md"
+  },
+  {
+    "path": ".agents/skills/adk-unit-design/references",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": ".agents/skills/adk-unit-design/references/WIKI.md"
+  },
+  {
+    "path": ".agents/skills/adk-unit-guide",
+    "tier": "docs",
+    "files": 2,
+    "code_files": 0,
+    "wiki_file": ".agents/skills/adk-unit-guide/WIKI.md"
+  },
+  {
+    "path": ".agents/skills/adk-unit-guide/references",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": ".agents/skills/adk-unit-guide/references/WIKI.md"
+  },
+  {
+    "path": ".agents/skills/adk-verify-snippets",
+    "tier": "docs",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": ".agents/skills/adk-verify-snippets/WIKI.md"
+  },
+  {
+    "path": ".agents/skills/adk-verify-snippets/scripts",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": ".agents/skills/adk-verify-snippets/scripts/WIKI.md"
+  },
+  {
+    "path": ".gemini",
+    "tier": "config",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": ".gemini/WIKI.md"
+  },
+  {
+    "path": ".github",
+    "tier": "config",
+    "files": 25,
+    "code_files": 2,
+    "wiki_file": ".github/WIKI.md"
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE",
+    "tier": "docs",
+    "files": 2,
+    "code_files": 0,
+    "wiki_file": ".github/ISSUE_TEMPLATE/WIKI.md"
+  },
+  {
+    "path": ".github/scripts",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": ".github/scripts/WIKI.md"
+  },
+  {
+    "path": ".github/workflows",
+    "tier": "config",
+    "files": 15,
+    "code_files": 0,
+    "wiki_file": ".github/workflows/WIKI.md"
+  },
+  {
+    "path": "assets",
+    "tier": "data",
+    "files": 3,
+    "code_files": 0,
+    "wiki_file": "assets/WIKI.md"
+  },
+  {
+    "path": "contributing",
+    "tier": "docs",
+    "files": 891,
+    "code_files": 494,
+    "wiki_file": "contributing/WIKI.md"
+  },
+  {
+    "path": "contributing/samples",
+    "tier": "code",
+    "files": 889,
+    "code_files": 494,
+    "wiki_file": "contributing/samples/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/a2a/a2a_auth",
+    "tier": "code",
+    "files": 6,
+    "code_files": 4,
+    "wiki_file": "contributing/samples/a2a/a2a_auth/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/a2a/a2a_auth/remote_a2a/bigquery_agent",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/a2a/a2a_auth/remote_a2a/bigquery_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/a2a/a2a_basic",
+    "tier": "code",
+    "files": 6,
+    "code_files": 4,
+    "wiki_file": "contributing/samples/a2a/a2a_basic/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/a2a/a2a_basic/remote_a2a/check_prime_agent",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/a2a/a2a_basic/remote_a2a/check_prime_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/a2a/a2a_human_in_loop",
+    "tier": "code",
+    "files": 6,
+    "code_files": 4,
+    "wiki_file": "contributing/samples/a2a/a2a_human_in_loop/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/a2a/a2a_human_in_loop/remote_a2a/human_in_loop",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/a2a/a2a_human_in_loop/remote_a2a/human_in_loop/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/a2a/a2a_root",
+    "tier": "code",
+    "files": 4,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/a2a/a2a_root/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/a2a/a2a_root/remote_a2a/hello_world",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/a2a/a2a_root/remote_a2a/hello_world/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/a2a/a2a_state_forwarding",
+    "tier": "code",
+    "files": 6,
+    "code_files": 4,
+    "wiki_file": "contributing/samples/a2a/a2a_state_forwarding/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/a2a/a2a_state_forwarding/remote_a2a/greet_agent",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/a2a/a2a_state_forwarding/remote_a2a/greet_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/adk_team",
+    "tier": "code",
+    "files": 55,
+    "code_files": 45,
+    "wiki_file": "contributing/samples/adk_team/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/adk_team/adk_answering_agent",
+    "tier": "code",
+    "files": 10,
+    "code_files": 9,
+    "wiki_file": "contributing/samples/adk_team/adk_answering_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/adk_team/adk_answering_agent/gemini_assistant",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/adk_team/adk_answering_agent/gemini_assistant/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/adk_team/adk_documentation",
+    "tier": "tests",
+    "files": 12,
+    "code_files": 11,
+    "wiki_file": "contributing/samples/adk_team/adk_documentation/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/adk_team/adk_documentation/adk_docs_updater",
+    "tier": "code",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/adk_team/adk_documentation/adk_docs_updater/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/adk_team/adk_documentation/adk_release_analyzer",
+    "tier": "code",
+    "files": 4,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/adk_team/adk_documentation/adk_release_analyzer/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/adk_team/adk_issue_formatting_agent",
+    "tier": "code",
+    "files": 4,
+    "code_files": 4,
+    "wiki_file": "contributing/samples/adk_team/adk_issue_formatting_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/adk_team/adk_issue_monitoring_agent",
+    "tier": "code",
+    "files": 7,
+    "code_files": 5,
+    "wiki_file": "contributing/samples/adk_team/adk_issue_monitoring_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/adk_team/adk_knowledge_agent",
+    "tier": "code",
+    "files": 5,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/adk_team/adk_knowledge_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/adk_team/adk_pr_agent",
+    "tier": "code",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/adk_team/adk_pr_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/adk_team/adk_pr_triaging_agent",
+    "tier": "code",
+    "files": 6,
+    "code_files": 5,
+    "wiki_file": "contributing/samples/adk_team/adk_pr_triaging_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/adk_team/adk_stale_agent",
+    "tier": "code",
+    "files": 7,
+    "code_files": 5,
+    "wiki_file": "contributing/samples/adk_team/adk_stale_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/code_execution/agent_engine_code_execution",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/code_execution/agent_engine_code_execution/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/code_execution/code_execution",
+    "tier": "code",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/code_execution/code_execution/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/code_execution/custom_code_execution",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/code_execution/custom_code_execution/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/code_execution/vertex_code_execution",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/code_execution/vertex_code_execution/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/config/core_basic_config",
+    "tier": "mixed",
+    "files": 2,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/config/core_basic_config/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/config/core_callback_config",
+    "tier": "code",
+    "files": 4,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/config/core_callback_config/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/config/core_custom_agent_config",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/config/core_custom_agent_config/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/config/core_generate_content_config_config",
+    "tier": "config",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/config/core_generate_content_config_config/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/context_management/cache_analysis",
+    "tier": "code",
+    "files": 5,
+    "code_files": 4,
+    "wiki_file": "contributing/samples/context_management/cache_analysis/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/context_management/history_management",
+    "tier": "code",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/context_management/history_management/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/context_management/memory",
+    "tier": "code",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/context_management/memory/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/context_management/memory_profiles",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/context_management/memory_profiles/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/context_management/migrate_session_db",
+    "tier": "code",
+    "files": 6,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/context_management/migrate_session_db/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/context_management/postgres_session_service",
+    "tier": "code",
+    "files": 5,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/context_management/postgres_session_service/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/context_management/rewind_session",
+    "tier": "code",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/context_management/rewind_session/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/context_management/session_state_agent",
+    "tier": "code",
+    "files": 4,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/context_management/session_state_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/context_management/static_instruction",
+    "tier": "code",
+    "files": 4,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/context_management/static_instruction/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/core/abort",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/core/abort/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/core/app",
+    "tier": "code",
+    "files": 5,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/core/app/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/core/app/tests",
+    "tier": "tests",
+    "files": 3,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/core/app/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/core/artifacts",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/core/artifacts/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/core/callbacks",
+    "tier": "code",
+    "files": 6,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/core/callbacks/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/core/callbacks/tests",
+    "tier": "tests",
+    "files": 3,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/core/callbacks/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/core/empty_agent",
+    "tier": "code",
+    "files": 6,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/core/empty_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/core/empty_agent/tests",
+    "tier": "tests",
+    "files": 3,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/core/empty_agent/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/core/hello_world",
+    "tier": "code",
+    "files": 6,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/core/hello_world/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/core/hello_world/tests",
+    "tier": "tests",
+    "files": 3,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/core/hello_world/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/core/input_output_schema",
+    "tier": "code",
+    "files": 5,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/core/input_output_schema/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/core/input_output_schema/tests",
+    "tier": "tests",
+    "files": 3,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/core/input_output_schema/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/core/logprobs",
+    "tier": "code",
+    "files": 6,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/core/logprobs/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/core/logprobs/tests",
+    "tier": "tests",
+    "files": 3,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/core/logprobs/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/core/quickstart",
+    "tier": "code",
+    "files": 6,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/core/quickstart/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/core/quickstart/tests",
+    "tier": "tests",
+    "files": 3,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/core/quickstart/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/core/runner_debug_example",
+    "tier": "code",
+    "files": 7,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/core/runner_debug_example/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/core/runner_debug_example/tests",
+    "tier": "tests",
+    "files": 3,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/core/runner_debug_example/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/environment_and_skills/agent_engine_environment",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/environment_and_skills/agent_engine_environment/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/environment_and_skills/daytona_environment",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/environment_and_skills/daytona_environment/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/environment_and_skills/e2b_env_skill_toolset",
+    "tier": "code",
+    "files": 7,
+    "code_files": 4,
+    "wiki_file": "contributing/samples/environment_and_skills/e2b_env_skill_toolset/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/environment_and_skills/e2b_env_skill_toolset/skills/calc-skill",
+    "tier": "docs",
+    "files": 2,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/environment_and_skills/e2b_env_skill_toolset/skills/calc-skill/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/environment_and_skills/e2b_env_skill_toolset/skills/calc-skill/scripts",
+    "tier": "code",
+    "files": 1,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/environment_and_skills/e2b_env_skill_toolset/skills/calc-skill/scripts/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/environment_and_skills/e2b_env_skill_toolset/skills/text-skill",
+    "tier": "docs",
+    "files": 2,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/environment_and_skills/e2b_env_skill_toolset/skills/text-skill/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/environment_and_skills/e2b_env_skill_toolset/skills/text-skill/scripts",
+    "tier": "code",
+    "files": 1,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/environment_and_skills/e2b_env_skill_toolset/skills/text-skill/scripts/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/environment_and_skills/e2b_environment",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/environment_and_skills/e2b_environment/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/environment_and_skills/local_env_skill_toolset",
+    "tier": "code",
+    "files": 7,
+    "code_files": 4,
+    "wiki_file": "contributing/samples/environment_and_skills/local_env_skill_toolset/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/environment_and_skills/local_env_skill_toolset/skills/calc-skill",
+    "tier": "docs",
+    "files": 2,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/environment_and_skills/local_env_skill_toolset/skills/calc-skill/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/environment_and_skills/local_env_skill_toolset/skills/calc-skill/scripts",
+    "tier": "code",
+    "files": 1,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/environment_and_skills/local_env_skill_toolset/skills/calc-skill/scripts/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/environment_and_skills/local_env_skill_toolset/skills/text-skill",
+    "tier": "docs",
+    "files": 2,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/environment_and_skills/local_env_skill_toolset/skills/text-skill/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/environment_and_skills/local_env_skill_toolset/skills/text-skill/scripts",
+    "tier": "code",
+    "files": 1,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/environment_and_skills/local_env_skill_toolset/skills/text-skill/scripts/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/environment_and_skills/local_environment",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/environment_and_skills/local_environment/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/environment_and_skills/local_environment_skill",
+    "tier": "code",
+    "files": 6,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/environment_and_skills/local_environment_skill/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/environment_and_skills/local_environment_skill/skills/weather-skill",
+    "tier": "docs",
+    "files": 3,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/environment_and_skills/local_environment_skill/skills/weather-skill/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/environment_and_skills/local_environment_skill/skills/weather-skill/references",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/environment_and_skills/local_environment_skill/skills/weather-skill/references/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/environment_and_skills/local_environment_skill/skills/weather-skill/scripts",
+    "tier": "code",
+    "files": 1,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/environment_and_skills/local_environment_skill/skills/weather-skill/scripts/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/environment_and_skills/opensandbox_environment",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/environment_and_skills/opensandbox_environment/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/environment_and_skills/skills",
+    "tier": "code",
+    "files": 10,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/environment_and_skills/skills/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/environment_and_skills/skills/skills/weather-skill",
+    "tier": "docs",
+    "files": 3,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/environment_and_skills/skills/skills/weather-skill/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/environment_and_skills/skills/skills/weather-skill/references",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/environment_and_skills/skills/skills/weather-skill/references/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/environment_and_skills/skills/skills/weather-skill/scripts",
+    "tier": "code",
+    "files": 1,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/environment_and_skills/skills/skills/weather-skill/scripts/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/environment_and_skills/skills/tests",
+    "tier": "tests",
+    "files": 4,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/environment_and_skills/skills/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/environment_and_skills/skills_agent",
+    "tier": "code",
+    "files": 5,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/environment_and_skills/skills_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/environment_and_skills/skills_agent/skills/weather-skill",
+    "tier": "docs",
+    "files": 3,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/environment_and_skills/skills_agent/skills/weather-skill/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/environment_and_skills/skills_agent/skills/weather-skill/references",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/environment_and_skills/skills_agent/skills/weather-skill/references/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/environment_and_skills/skills_agent/skills/weather-skill/scripts",
+    "tier": "code",
+    "files": 1,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/environment_and_skills/skills_agent/skills/weather-skill/scripts/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/environment_and_skills/skills_agent_gcs",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/environment_and_skills/skills_agent_gcs/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/environment_and_skills/skills_inject_state",
+    "tier": "code",
+    "files": 4,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/environment_and_skills/skills_inject_state/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/environment_and_skills/skills_inject_state/skills/code-review-skill",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/environment_and_skills/skills_inject_state/skills/code-review-skill/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/evaluation",
+    "tier": "docs",
+    "files": 28,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/evaluation/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/evaluation/basic_criteria",
+    "tier": "config",
+    "files": 3,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/evaluation/basic_criteria/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/evaluation/custom_metric",
+    "tier": "code",
+    "files": 4,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/evaluation/custom_metric/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/evaluation/efficiency_metrics",
+    "tier": "config",
+    "files": 3,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/evaluation/efficiency_metrics/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/evaluation/home_automation_agent",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/evaluation/home_automation_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/evaluation/llm_judge_match",
+    "tier": "config",
+    "files": 3,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/evaluation/llm_judge_match/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/evaluation/rubric_criteria",
+    "tier": "config",
+    "files": 3,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/evaluation/rubric_criteria/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/evaluation/test_file_vs_evalset",
+    "tier": "tests",
+    "files": 4,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/evaluation/test_file_vs_evalset/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/evaluation/user_simulation",
+    "tier": "config",
+    "files": 5,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/evaluation/user_simulation/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/hitl/classifier_tool_gate",
+    "tier": "code",
+    "files": 4,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/hitl/classifier_tool_gate/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/hitl/human_in_loop",
+    "tier": "code",
+    "files": 6,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/hitl/human_in_loop/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/hitl/human_in_loop/tests",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/hitl/human_in_loop/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/hitl/human_tool_confirmation",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/hitl/human_tool_confirmation/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/hitl/human_tool_confirmation/tests",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/hitl/human_tool_confirmation/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/hitl/request_input_tool",
+    "tier": "code",
+    "files": 3,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/hitl/request_input_tool/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/hitl/request_input_tool/tests",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/hitl/request_input_tool/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/hitl/tool_confirmation",
+    "tier": "code",
+    "files": 8,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/hitl/tool_confirmation/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/hitl/tool_confirmation/tests",
+    "tier": "tests",
+    "files": 5,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/hitl/tool_confirmation/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/hitl/tool_human_in_the_loop_config",
+    "tier": "code",
+    "files": 4,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/hitl/tool_human_in_the_loop_config/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/agent_registry_agent",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/agent_registry_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/antigravity_agent",
+    "tier": "code",
+    "files": 3,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/integrations/antigravity_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/antigravity_agent_as_sub_agent",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/antigravity_agent_as_sub_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/antigravity_agent_with_sub_agents",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/antigravity_agent_with_sub_agents/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/antigravity_workflow",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/antigravity_workflow/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/api_registry_agent",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/api_registry_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/application_integration_agent",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/application_integration_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/authn-adk-all-in-one",
+    "tier": "docs",
+    "files": 19,
+    "code_files": 5,
+    "wiki_file": "contributing/samples/integrations/authn-adk-all-in-one/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/authn-adk-all-in-one/adk_agents",
+    "tier": "mixed",
+    "files": 5,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/authn-adk-all-in-one/adk_agents/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/authn-adk-all-in-one/adk_agents/agent_openapi_tools",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/authn-adk-all-in-one/adk_agents/agent_openapi_tools/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/authn-adk-all-in-one/doc_images",
+    "tier": "data",
+    "files": 3,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/integrations/authn-adk-all-in-one/doc_images/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/authn-adk-all-in-one/hotel_booker_app",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/authn-adk-all-in-one/hotel_booker_app/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/authn-adk-all-in-one/idp",
+    "tier": "code",
+    "files": 6,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/integrations/authn-adk-all-in-one/idp/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/authn-adk-all-in-one/idp/templates",
+    "tier": "data",
+    "files": 3,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/integrations/authn-adk-all-in-one/idp/templates/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/bigquery",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/bigquery/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/bigquery_mcp",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/bigquery_mcp/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/bigtable",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/bigtable/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/crewai_tool_kwargs",
+    "tier": "code",
+    "files": 4,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/integrations/crewai_tool_kwargs/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/data_agent",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/data_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/eventarc/domain_specific_agent",
+    "tier": "code",
+    "files": 2,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/integrations/eventarc/domain_specific_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/eventarc/generic_agent",
+    "tier": "code",
+    "files": 2,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/integrations/eventarc/generic_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/files_retrieval_agent",
+    "tier": "code",
+    "files": 5,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/files_retrieval_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/files_retrieval_agent/data",
+    "tier": "docs",
+    "files": 2,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/integrations/files_retrieval_agent/data/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/gcp_auth",
+    "tier": "code",
+    "files": 7,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/integrations/gcp_auth/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/gcp_auth/client",
+    "tier": "code",
+    "files": 5,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/gcp_auth/client/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/gcp_auth/client/static",
+    "tier": "code",
+    "files": 3,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/integrations/gcp_auth/client/static/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/gcp_skill_registry_agent",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/gcp_skill_registry_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/gcs",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/gcs/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/gcs_admin",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/gcs_admin/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/gepa",
+    "tier": "code",
+    "files": 18,
+    "code_files": 10,
+    "wiki_file": "contributing/samples/integrations/gepa/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/gepa/voter_agent",
+    "tier": "code",
+    "files": 6,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/integrations/gepa/voter_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/gke_agent_sandbox",
+    "tier": "mixed",
+    "files": 2,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/integrations/gke_agent_sandbox/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/google_api",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/google_api/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/google_maps_photo_audit",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/google_maps_photo_audit/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/google_search_agent",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/google_search_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/integration_connector_euc_agent",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/integration_connector_euc_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/jira_agent",
+    "tier": "code",
+    "files": 7,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/integrations/jira_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/langchain_structured_tool_agent",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/langchain_structured_tool_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/langchain_youtube_search_agent",
+    "tier": "code",
+    "files": 4,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/langchain_youtube_search_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/livekit",
+    "tier": "code",
+    "files": 11,
+    "code_files": 8,
+    "wiki_file": "contributing/samples/integrations/livekit/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/livekit/client",
+    "tier": "code",
+    "files": 4,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/livekit/client/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/livekit/client/static",
+    "tier": "code",
+    "files": 3,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/integrations/livekit/client/static/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/oauth2_client_credentials",
+    "tier": "code",
+    "files": 5,
+    "code_files": 4,
+    "wiki_file": "contributing/samples/integrations/oauth2_client_credentials/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/oauth_calendar_agent",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/oauth_calendar_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/parameter_manager",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/parameter_manager/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/pubsub",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/pubsub/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/rag_agent",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/rag_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/sandbox_computer_use",
+    "tier": "code",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/integrations/sandbox_computer_use/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/secret_manager",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/secret_manager/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/slack_agent",
+    "tier": "code",
+    "files": 2,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/integrations/slack_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/spanner",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/spanner/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/spanner_admin",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/spanner_admin/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/spanner_rag_agent",
+    "tier": "code",
+    "files": 4,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/spanner_rag_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/teams_agent",
+    "tier": "code",
+    "files": 2,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/integrations/teams_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/teams_notification_agent",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/teams_notification_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/integrations/toolbox_agent",
+    "tier": "code",
+    "files": 5,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/integrations/toolbox_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/legacy_workflows/non_llm_sequential",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/legacy_workflows/non_llm_sequential/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/legacy_workflows/simple_sequential_agent",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/legacy_workflows/simple_sequential_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/legacy_workflows/workflow_agent_seq",
+    "tier": "code",
+    "files": 5,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/legacy_workflows/workflow_agent_seq/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/live/api_server_example",
+    "tier": "code",
+    "files": 4,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/live/api_server_example/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/live/cascade",
+    "tier": "code",
+    "files": 5,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/live/cascade/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/live/debug_utils",
+    "tier": "code",
+    "files": 1,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/live/debug_utils/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/live/multi_agent",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/live/multi_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/live/non_blocking_tool_agent",
+    "tier": "code",
+    "files": 5,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/live/non_blocking_tool_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/live/parallel_tools_agent",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/live/parallel_tools_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/live/single_agent",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/live/single_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/live/streaming_tool_events",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/live/streaming_tool_events/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/live/tool_callbacks_agent",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/live/tool_callbacks_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/live/tools_agent",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/live/tools_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/live/workflow",
+    "tier": "code",
+    "files": 5,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/live/workflow/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/managed_agent/basic",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/managed_agent/basic/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/managed_agent/code_execution",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/managed_agent/code_execution/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/managed_agent/custom_agent",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/managed_agent/custom_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/managed_agent/remote_mcp",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/managed_agent/remote_mcp/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/managed_agent/single_turn",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/managed_agent/single_turn/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/managed_agent/system_instruction",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/managed_agent/system_instruction/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/mcp/mcp_dynamic_header_agent",
+    "tier": "code",
+    "files": 4,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/mcp/mcp_dynamic_header_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/mcp/mcp_in_agent_tool_remote",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/mcp/mcp_in_agent_tool_remote/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/mcp/mcp_in_agent_tool_stdio",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/mcp/mcp_in_agent_tool_stdio/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/mcp/mcp_postgres_agent",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/mcp/mcp_postgres_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/mcp/mcp_progress_callback_agent",
+    "tier": "code",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/mcp/mcp_progress_callback_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/mcp/mcp_server_side_sampling",
+    "tier": "code",
+    "files": 4,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/mcp/mcp_server_side_sampling/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/mcp/mcp_service_account_agent",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/mcp/mcp_service_account_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/mcp/mcp_sse_agent",
+    "tier": "code",
+    "files": 4,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/mcp/mcp_sse_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/mcp/mcp_sse_mtls_agent",
+    "tier": "code",
+    "files": 4,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/mcp/mcp_sse_mtls_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/mcp/mcp_stdio_notion_agent",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/mcp/mcp_stdio_notion_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/mcp/mcp_stdio_server_agent",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/mcp/mcp_stdio_server_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/mcp/mcp_streamablehttp_agent",
+    "tier": "code",
+    "files": 4,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/mcp/mcp_streamablehttp_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/mcp/mcp_toolset_auth",
+    "tier": "code",
+    "files": 5,
+    "code_files": 4,
+    "wiki_file": "contributing/samples/mcp/mcp_toolset_auth/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/mcp/tool_mcp_stdio_notion_config",
+    "tier": "mixed",
+    "files": 2,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/mcp/tool_mcp_stdio_notion_config/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/memory",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/memory/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/models/azure_responses_streaming",
+    "tier": "code",
+    "files": 4,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/models/azure_responses_streaming/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/models/grok",
+    "tier": "code",
+    "files": 4,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/models/grok/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/models/hello_world_anthropic",
+    "tier": "code",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/models/hello_world_anthropic/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/models/hello_world_apigeellm",
+    "tier": "code",
+    "files": 4,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/models/hello_world_apigeellm/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/models/hello_world_gemma",
+    "tier": "code",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/models/hello_world_gemma/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/models/hello_world_gemma3_ollama",
+    "tier": "code",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/models/hello_world_gemma3_ollama/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/models/hello_world_litellm",
+    "tier": "code",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/models/hello_world_litellm/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/models/hello_world_litellm_add_function_to_prompt",
+    "tier": "code",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/models/hello_world_litellm_add_function_to_prompt/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/models/hello_world_nvidia",
+    "tier": "code",
+    "files": 4,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/models/hello_world_nvidia/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/models/hello_world_ollama",
+    "tier": "code",
+    "files": 4,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/models/hello_world_ollama/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/models/hello_world_openai",
+    "tier": "code",
+    "files": 4,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/models/hello_world_openai/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/models/interactions_api",
+    "tier": "code",
+    "files": 9,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/models/interactions_api/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/models/interactions_api/tests",
+    "tier": "tests",
+    "files": 5,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/models/interactions_api/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/models/litellm_inline_tool_call",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/models/litellm_inline_tool_call/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/models/litellm_streaming",
+    "tier": "code",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/models/litellm_streaming/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/models/litellm_structured_output",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/models/litellm_structured_output/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/models/litellm_with_fallback_models",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/models/litellm_with_fallback_models/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/models/manual_ollama_test",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/models/manual_ollama_test/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/models/openai_responses_reasoning",
+    "tier": "code",
+    "files": 4,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/models/openai_responses_reasoning/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/multi_agent/hello_world_ma",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/multi_agent/hello_world_ma/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/multi_agent/hello_world_ma/tests",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/multi_agent/hello_world_ma/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/multi_agent/multi_agent_basic_config",
+    "tier": "config",
+    "files": 4,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/multi_agent/multi_agent_basic_config/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/multi_agent/multi_agent_llm_config",
+    "tier": "code",
+    "files": 5,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/multi_agent/multi_agent_llm_config/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/multi_agent/multi_agent_loop_config",
+    "tier": "config",
+    "files": 6,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/multi_agent/multi_agent_loop_config/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/multi_agent/multi_agent_loop_config/writer_agents",
+    "tier": "config",
+    "files": 3,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/multi_agent/multi_agent_loop_config/writer_agents/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/multi_agent/multi_agent_seq_config",
+    "tier": "mixed",
+    "files": 5,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/multi_agent/multi_agent_seq_config/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/multi_agent/multi_agent_seq_config/sub_agents",
+    "tier": "config",
+    "files": 3,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/multi_agent/multi_agent_seq_config/sub_agents/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/multi_agent/single_turn_sub_agent",
+    "tier": "code",
+    "files": 5,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/multi_agent/single_turn_sub_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/multi_agent/single_turn_sub_agent/tests",
+    "tier": "tests",
+    "files": 3,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/multi_agent/single_turn_sub_agent/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/multi_agent/sub_agents",
+    "tier": "code",
+    "files": 5,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/multi_agent/sub_agents/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/multi_agent/sub_agents/tests",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/multi_agent/sub_agents/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/multi_agent/sub_agents_config",
+    "tier": "code",
+    "files": 4,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/multi_agent/sub_agents_config/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/multi_agent/task_sub_agent",
+    "tier": "code",
+    "files": 7,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/multi_agent/task_sub_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/multi_agent/task_sub_agent/tests",
+    "tier": "tests",
+    "files": 5,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/multi_agent/task_sub_agent/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/multi_agent/three_layer_transfer",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/multi_agent/three_layer_transfer/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/multimodal/computer_use",
+    "tier": "code",
+    "files": 4,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/multimodal/computer_use/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/multimodal/generate_image",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/multimodal/generate_image/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/multimodal/multimodal",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/multimodal/multimodal/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/multimodal/multimodal_tool_results",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/multimodal/multimodal_tool_results/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/multimodal/static_non_text_content",
+    "tier": "code",
+    "files": 4,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/multimodal/static_non_text_content/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/patterns/context_offloading_with_artifact",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/patterns/context_offloading_with_artifact/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/patterns/fields_planner",
+    "tier": "code",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/patterns/fields_planner/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/patterns/json_passing_agent",
+    "tier": "code",
+    "files": 4,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/patterns/json_passing_agent/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/patterns/workflow_triage",
+    "tier": "code",
+    "files": 4,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/patterns/workflow_triage/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/plugins/plugin_basic",
+    "tier": "code",
+    "files": 4,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/plugins/plugin_basic/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/plugins/plugin_bigquery_agent_analytics",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/plugins/plugin_bigquery_agent_analytics/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/plugins/plugin_context_filter",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/plugins/plugin_context_filter/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/plugins/plugin_debug_logging",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/plugins/plugin_debug_logging/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/plugins/plugin_model_armor",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/plugins/plugin_model_armor/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/plugins/plugin_reflect_tool_retry",
+    "tier": "docs",
+    "files": 5,
+    "code_files": 4,
+    "wiki_file": "contributing/samples/plugins/plugin_reflect_tool_retry/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/plugins/plugin_reflect_tool_retry/basic",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/plugins/plugin_reflect_tool_retry/basic/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/plugins/plugin_reflect_tool_retry/hallucinating_func_name",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/plugins/plugin_reflect_tool_retry/hallucinating_func_name/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/tools/agent_tool_with_grounding_metadata",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/tools/agent_tool_with_grounding_metadata/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/tools/built_in_multi_tools",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/tools/built_in_multi_tools/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/tools/function_tools",
+    "tier": "code",
+    "files": 6,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/tools/function_tools/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/tools/function_tools/tests",
+    "tier": "tests",
+    "files": 3,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/tools/function_tools/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/tools/hello_world_stream_fc_args",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/tools/hello_world_stream_fc_args/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/tools/long_running_functions",
+    "tier": "code",
+    "files": 5,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/tools/long_running_functions/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/tools/long_running_functions/tests",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/tools/long_running_functions/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/tools/model_consult",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/tools/model_consult/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/tools/output_schema_with_tools",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/tools/output_schema_with_tools/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/tools/parallel_functions",
+    "tier": "code",
+    "files": 6,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/tools/parallel_functions/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/tools/parallel_functions/tests",
+    "tier": "tests",
+    "files": 3,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/tools/parallel_functions/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/tools/pydantic_argument",
+    "tier": "code",
+    "files": 7,
+    "code_files": 3,
+    "wiki_file": "contributing/samples/tools/pydantic_argument/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/tools/pydantic_argument/tests",
+    "tier": "tests",
+    "files": 3,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/tools/pydantic_argument/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/tools/tool_agent_tool_config",
+    "tier": "config",
+    "files": 3,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/tools/tool_agent_tool_config/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/tools/tool_builtin_config",
+    "tier": "config",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/tools/tool_builtin_config/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/tools/tool_functions_config",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/tools/tool_functions_config/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/agent_in_workflow",
+    "tier": "code",
+    "files": 8,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/workflows/agent_in_workflow/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/agent_in_workflow/tests",
+    "tier": "tests",
+    "files": 6,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/workflows/agent_in_workflow/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/auth_api_key",
+    "tier": "code",
+    "files": 3,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/workflows/auth_api_key/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/auth_api_key/tests",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/workflows/auth_api_key/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/auth_oauth",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/workflows/auth_oauth/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/classifier_node",
+    "tier": "code",
+    "files": 2,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/workflows/classifier_node/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/dynamic_fan_out_fan_in",
+    "tier": "code",
+    "files": 2,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/workflows/dynamic_fan_out_fan_in/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/dynamic_nodes",
+    "tier": "code",
+    "files": 3,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/workflows/dynamic_nodes/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/dynamic_nodes/tests",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/workflows/dynamic_nodes/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/fan_out_fan_in",
+    "tier": "code",
+    "files": 3,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/workflows/fan_out_fan_in/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/fan_out_fan_in/tests",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/workflows/fan_out_fan_in/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/loop",
+    "tier": "code",
+    "files": 4,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/workflows/loop/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/loop/tests",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/workflows/loop/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/loop_config",
+    "tier": "code",
+    "files": 7,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/workflows/loop_config/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/loop_config/tests",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/workflows/loop_config/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/loop_self",
+    "tier": "code",
+    "files": 3,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/workflows/loop_self/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/loop_self/tests",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/workflows/loop_self/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/message",
+    "tier": "code",
+    "files": 3,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/workflows/message/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/message/tests",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/workflows/message/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/multi_triggers",
+    "tier": "code",
+    "files": 3,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/workflows/multi_triggers/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/multi_triggers/tests",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/workflows/multi_triggers/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/nested_workflow",
+    "tier": "code",
+    "files": 4,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/workflows/nested_workflow/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/nested_workflow/tests",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/workflows/nested_workflow/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/node_as_tool",
+    "tier": "code",
+    "files": 3,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/workflows/node_as_tool/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/node_as_tool/tests",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/workflows/node_as_tool/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/node_output",
+    "tier": "code",
+    "files": 3,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/workflows/node_output/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/node_output/tests",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/workflows/node_output/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/parallel_worker",
+    "tier": "code",
+    "files": 3,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/workflows/parallel_worker/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/parallel_worker/tests",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/workflows/parallel_worker/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/request_input",
+    "tier": "code",
+    "files": 4,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/workflows/request_input/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/request_input/tests",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/workflows/request_input/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/request_input_advanced",
+    "tier": "code",
+    "files": 3,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/workflows/request_input_advanced/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/request_input_advanced/tests",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/workflows/request_input_advanced/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/request_input_rerun",
+    "tier": "code",
+    "files": 3,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/workflows/request_input_rerun/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/request_input_rerun/tests",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/workflows/request_input_rerun/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/retry",
+    "tier": "code",
+    "files": 3,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/workflows/retry/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/retry/tests",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/workflows/retry/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/route",
+    "tier": "code",
+    "files": 3,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/workflows/route/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/route/tests",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/workflows/route/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/sequence",
+    "tier": "code",
+    "files": 4,
+    "code_files": 2,
+    "wiki_file": "contributing/samples/workflows/sequence/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/sequence/tests",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/workflows/sequence/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/state",
+    "tier": "code",
+    "files": 3,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/workflows/state/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/state/tests",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/workflows/state/tests/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/use_as_output",
+    "tier": "code",
+    "files": 3,
+    "code_files": 1,
+    "wiki_file": "contributing/samples/workflows/use_as_output/WIKI.md"
+  },
+  {
+    "path": "contributing/samples/workflows/use_as_output/tests",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "contributing/samples/workflows/use_as_output/tests/WIKI.md"
+  },
+  {
+    "path": "docs/guides",
+    "tier": "docs",
+    "files": 108,
+    "code_files": 0,
+    "wiki_file": "docs/guides/WIKI.md"
+  },
+  {
+    "path": "docs/guides/a2a/agent/config",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/a2a/agent/config/WIKI.md"
+  },
+  {
+    "path": "docs/guides/a2a/executor/a2a_agent_executor",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/a2a/executor/a2a_agent_executor/WIKI.md"
+  },
+  {
+    "path": "docs/guides/a2a/utils/agent_card_builder",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/a2a/utils/agent_card_builder/WIKI.md"
+  },
+  {
+    "path": "docs/guides/a2a/utils/agent_to_a2a",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/a2a/utils/agent_to_a2a/WIKI.md"
+  },
+  {
+    "path": "docs/guides/agents/base_agent",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/agents/base_agent/WIKI.md"
+  },
+  {
+    "path": "docs/guides/agents/config",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/agents/config/WIKI.md"
+  },
+  {
+    "path": "docs/guides/agents/context",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/agents/context/WIKI.md"
+  },
+  {
+    "path": "docs/guides/agents/invocation_context",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/agents/invocation_context/WIKI.md"
+  },
+  {
+    "path": "docs/guides/agents/llm_agent",
+    "tier": "docs",
+    "files": 3,
+    "code_files": 0,
+    "wiki_file": "docs/guides/agents/llm_agent/WIKI.md"
+  },
+  {
+    "path": "docs/guides/agents/managed_agent",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/agents/managed_agent/WIKI.md"
+  },
+  {
+    "path": "docs/guides/agents/remote_a2a_agent",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/agents/remote_a2a_agent/WIKI.md"
+  },
+  {
+    "path": "docs/guides/agents/run_config",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/agents/run_config/WIKI.md"
+  },
+  {
+    "path": "docs/guides/apps/app",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/apps/app/WIKI.md"
+  },
+  {
+    "path": "docs/guides/apps/events_compaction",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/apps/events_compaction/WIKI.md"
+  },
+  {
+    "path": "docs/guides/apps/resumability",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/apps/resumability/WIKI.md"
+  },
+  {
+    "path": "docs/guides/artifacts/artifact_service",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/artifacts/artifact_service/WIKI.md"
+  },
+  {
+    "path": "docs/guides/auth/kms_encryptor",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/auth/kms_encryptor/WIKI.md"
+  },
+  {
+    "path": "docs/guides/auth/tool_auth",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/auth/tool_auth/WIKI.md"
+  },
+  {
+    "path": "docs/guides/cli/fast_api",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/cli/fast_api/WIKI.md"
+  },
+  {
+    "path": "docs/guides/cli/service_registry",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/cli/service_registry/WIKI.md"
+  },
+  {
+    "path": "docs/guides/code_executors/code_executor",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/code_executors/code_executor/WIKI.md"
+  },
+  {
+    "path": "docs/guides/environment/base_environment",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/environment/base_environment/WIKI.md"
+  },
+  {
+    "path": "docs/guides/errors",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/errors/WIKI.md"
+  },
+  {
+    "path": "docs/guides/evaluation/agent_evaluator",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/evaluation/agent_evaluator/WIKI.md"
+  },
+  {
+    "path": "docs/guides/evaluation/efficiency_evaluators",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/evaluation/efficiency_evaluators/WIKI.md"
+  },
+  {
+    "path": "docs/guides/evaluation/eval_config",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/evaluation/eval_config/WIKI.md"
+  },
+  {
+    "path": "docs/guides/evaluation/eval_service",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/evaluation/eval_service/WIKI.md"
+  },
+  {
+    "path": "docs/guides/evaluation/evaluator",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/evaluation/evaluator/WIKI.md"
+  },
+  {
+    "path": "docs/guides/events/event",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/events/event/WIKI.md"
+  },
+  {
+    "path": "docs/guides/events/event_actions",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/events/event_actions/WIKI.md"
+  },
+  {
+    "path": "docs/guides/events/internal_metadata",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/events/internal_metadata/WIKI.md"
+  },
+  {
+    "path": "docs/guides/events/request_input",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/events/request_input/WIKI.md"
+  },
+  {
+    "path": "docs/guides/examples/example",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/examples/example/WIKI.md"
+  },
+  {
+    "path": "docs/guides/features/feature_registry",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/features/feature_registry/WIKI.md"
+  },
+  {
+    "path": "docs/guides/flows/llm_flows/base_llm_flow",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/flows/llm_flows/base_llm_flow/WIKI.md"
+  },
+  {
+    "path": "docs/guides/integrations/bigquery/bigquery_toolset",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/integrations/bigquery/bigquery_toolset/WIKI.md"
+  },
+  {
+    "path": "docs/guides/integrations/crewai/crewai_tool",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/integrations/crewai/crewai_tool/WIKI.md"
+  },
+  {
+    "path": "docs/guides/integrations/daytona/daytona_environment",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/integrations/daytona/daytona_environment/WIKI.md"
+  },
+  {
+    "path": "docs/guides/integrations/e2b/e2b_environment",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/integrations/e2b/e2b_environment/WIKI.md"
+  },
+  {
+    "path": "docs/guides/integrations/firestore/firestore_session_service",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/integrations/firestore/firestore_session_service/WIKI.md"
+  },
+  {
+    "path": "docs/guides/integrations/gcs/gcs_toolset",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/integrations/gcs/gcs_toolset/WIKI.md"
+  },
+  {
+    "path": "docs/guides/integrations/google_maps",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/integrations/google_maps/WIKI.md"
+  },
+  {
+    "path": "docs/guides/integrations/langchain/langchain_tool",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/integrations/langchain/langchain_tool/WIKI.md"
+  },
+  {
+    "path": "docs/guides/integrations/model_armor",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/integrations/model_armor/WIKI.md"
+  },
+  {
+    "path": "docs/guides/integrations/mongodb/memory_service",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/integrations/mongodb/memory_service/WIKI.md"
+  },
+  {
+    "path": "docs/guides/integrations/mongodb/mongodb_toolset",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/integrations/mongodb/mongodb_toolset/WIKI.md"
+  },
+  {
+    "path": "docs/guides/integrations/mongodb/session_service",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/integrations/mongodb/session_service/WIKI.md"
+  },
+  {
+    "path": "docs/guides/integrations/openai/openai_decisions_classifier",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/integrations/openai/openai_decisions_classifier/WIKI.md"
+  },
+  {
+    "path": "docs/guides/integrations/redis/redis_session_service",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/integrations/redis/redis_session_service/WIKI.md"
+  },
+  {
+    "path": "docs/guides/integrations/teams/teams_runner",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/integrations/teams/teams_runner/WIKI.md"
+  },
+  {
+    "path": "docs/guides/integrations/typesafe/typesafe_classifier",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/integrations/typesafe/typesafe_classifier/WIKI.md"
+  },
+  {
+    "path": "docs/guides/integrations/vmaas/agent_engine_environment",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/integrations/vmaas/agent_engine_environment/WIKI.md"
+  },
+  {
+    "path": "docs/guides/labs/antigravity",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/labs/antigravity/WIKI.md"
+  },
+  {
+    "path": "docs/guides/labs/classifiers/classifier_node",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/labs/classifiers/classifier_node/WIKI.md"
+  },
+  {
+    "path": "docs/guides/labs/classifiers/llm_classifier",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/labs/classifiers/llm_classifier/WIKI.md"
+  },
+  {
+    "path": "docs/guides/live/cascade_live",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/live/cascade_live/WIKI.md"
+  },
+  {
+    "path": "docs/guides/live/gemini_stt",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/live/gemini_stt/WIKI.md"
+  },
+  {
+    "path": "docs/guides/live/gemini_tts",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/live/gemini_tts/WIKI.md"
+  },
+  {
+    "path": "docs/guides/live/live_request_queue",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/live/live_request_queue/WIKI.md"
+  },
+  {
+    "path": "docs/guides/live/tools",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/live/tools/WIKI.md"
+  },
+  {
+    "path": "docs/guides/memory/memory_service",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/memory/memory_service/WIKI.md"
+  },
+  {
+    "path": "docs/guides/models/fallback_model",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/models/fallback_model/WIKI.md"
+  },
+  {
+    "path": "docs/guides/models/llm_registry",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/models/llm_registry/WIKI.md"
+  },
+  {
+    "path": "docs/guides/models/service_tier",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/models/service_tier/WIKI.md"
+  },
+  {
+    "path": "docs/guides/optimization/agent_optimizer",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/optimization/agent_optimizer/WIKI.md"
+  },
+  {
+    "path": "docs/guides/planners/planner",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/planners/planner/WIKI.md"
+  },
+  {
+    "path": "docs/guides/plugins/bigquery_agent_analytics_eval_sql",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/plugins/bigquery_agent_analytics_eval_sql/WIKI.md"
+  },
+  {
+    "path": "docs/guides/plugins/reflect_retry_model_plugin",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/plugins/reflect_retry_model_plugin/WIKI.md"
+  },
+  {
+    "path": "docs/guides/plugins/reflect_retry_tool_plugin",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/plugins/reflect_retry_tool_plugin/WIKI.md"
+  },
+  {
+    "path": "docs/guides/plugins/tool_call_integrity_plugin",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/plugins/tool_call_integrity_plugin/WIKI.md"
+  },
+  {
+    "path": "docs/guides/runners/runner",
+    "tier": "docs",
+    "files": 4,
+    "code_files": 0,
+    "wiki_file": "docs/guides/runners/runner/WIKI.md"
+  },
+  {
+    "path": "docs/guides/sessions/buffered_session_service",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/sessions/buffered_session_service/WIKI.md"
+  },
+  {
+    "path": "docs/guides/sessions/session",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/sessions/session/WIKI.md"
+  },
+  {
+    "path": "docs/guides/sessions/state",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/sessions/state/WIKI.md"
+  },
+  {
+    "path": "docs/guides/skills/skill",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/skills/skill/WIKI.md"
+  },
+  {
+    "path": "docs/guides/skills/skill_registry",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/skills/skill_registry/WIKI.md"
+  },
+  {
+    "path": "docs/guides/telemetry/telemetry_config",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/telemetry/telemetry_config/WIKI.md"
+  },
+  {
+    "path": "docs/guides/tools/agent_tool",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/tools/agent_tool/WIKI.md"
+  },
+  {
+    "path": "docs/guides/tools/base_tool",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/tools/base_tool/WIKI.md"
+  },
+  {
+    "path": "docs/guides/tools/base_toolset",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/tools/base_toolset/WIKI.md"
+  },
+  {
+    "path": "docs/guides/tools/function_tool",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/tools/function_tool/WIKI.md"
+  },
+  {
+    "path": "docs/guides/tools/long_running_tool",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/tools/long_running_tool/WIKI.md"
+  },
+  {
+    "path": "docs/guides/tools/mcp_tool/agent_to_mcp",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/tools/mcp_tool/agent_to_mcp/WIKI.md"
+  },
+  {
+    "path": "docs/guides/tools/mcp_tool/mcp_toolset",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/tools/mcp_tool/mcp_toolset/WIKI.md"
+  },
+  {
+    "path": "docs/guides/tools/model_consult/force_escalation_plugin",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/tools/model_consult/force_escalation_plugin/WIKI.md"
+  },
+  {
+    "path": "docs/guides/tools/model_consult/model_consult_tool",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/tools/model_consult/model_consult_tool/WIKI.md"
+  },
+  {
+    "path": "docs/guides/tools/model_consult/observability_plugin",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/tools/model_consult/observability_plugin/WIKI.md"
+  },
+  {
+    "path": "docs/guides/tools/node_tool",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/tools/node_tool/WIKI.md"
+  },
+  {
+    "path": "docs/guides/tools/skill_toolset",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/tools/skill_toolset/WIKI.md"
+  },
+  {
+    "path": "docs/guides/tools/tool_args_matcher/tool_args_matcher",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/tools/tool_args_matcher/tool_args_matcher/WIKI.md"
+  },
+  {
+    "path": "docs/guides/tools/tool_confirmation",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/tools/tool_confirmation/WIKI.md"
+  },
+  {
+    "path": "docs/guides/tools/tool_context",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/tools/tool_context/WIKI.md"
+  },
+  {
+    "path": "docs/guides/utils/instructions_utils",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/utils/instructions_utils/WIKI.md"
+  },
+  {
+    "path": "docs/guides/workflow/base_node",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/workflow/base_node/WIKI.md"
+  },
+  {
+    "path": "docs/guides/workflow/dynamic_nodes",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/workflow/dynamic_nodes/WIKI.md"
+  },
+  {
+    "path": "docs/guides/workflow/function_node",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/workflow/function_node/WIKI.md"
+  },
+  {
+    "path": "docs/guides/workflow/graph",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/workflow/graph/WIKI.md"
+  },
+  {
+    "path": "docs/guides/workflow/join_node",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/workflow/join_node/WIKI.md"
+  },
+  {
+    "path": "docs/guides/workflow/node",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/workflow/node/WIKI.md"
+  },
+  {
+    "path": "docs/guides/workflow/parallel_worker",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/workflow/parallel_worker/WIKI.md"
+  },
+  {
+    "path": "docs/guides/workflow/retry_config",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/workflow/retry_config/WIKI.md"
+  },
+  {
+    "path": "docs/guides/workflow/workflow",
+    "tier": "docs",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "docs/guides/workflow/workflow/WIKI.md"
+  },
+  {
+    "path": "scripts",
+    "tier": "code",
+    "files": 11,
+    "code_files": 10,
+    "wiki_file": "scripts/WIKI.md"
+  },
+  {
+    "path": "src/google/adk",
+    "tier": "code",
+    "files": 991,
+    "code_files": 939,
+    "wiki_file": "src/google/adk/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/a2a",
+    "tier": "code",
+    "files": 31,
+    "code_files": 31,
+    "wiki_file": "src/google/adk/a2a/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/a2a/agent",
+    "tier": "code",
+    "files": 6,
+    "code_files": 6,
+    "wiki_file": "src/google/adk/a2a/agent/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/a2a/agent/interceptors",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "src/google/adk/a2a/agent/interceptors/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/a2a/converters",
+    "tier": "code",
+    "files": 8,
+    "code_files": 8,
+    "wiki_file": "src/google/adk/a2a/converters/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/a2a/executor",
+    "tier": "code",
+    "files": 9,
+    "code_files": 9,
+    "wiki_file": "src/google/adk/a2a/executor/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/a2a/executor/interceptors",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "src/google/adk/a2a/executor/interceptors/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/a2a/logs",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "src/google/adk/a2a/logs/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/a2a/utils",
+    "tier": "code",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "src/google/adk/a2a/utils/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/agents",
+    "tier": "code",
+    "files": 35,
+    "code_files": 34,
+    "wiki_file": "src/google/adk/agents/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/agents/config_schemas",
+    "tier": "config",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "src/google/adk/agents/config_schemas/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/agents/llm",
+    "tier": "code",
+    "files": 4,
+    "code_files": 4,
+    "wiki_file": "src/google/adk/agents/llm/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/agents/llm/task",
+    "tier": "code",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "src/google/adk/agents/llm/task/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/apps",
+    "tier": "code",
+    "files": 6,
+    "code_files": 6,
+    "wiki_file": "src/google/adk/apps/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/artifacts",
+    "tier": "code",
+    "files": 6,
+    "code_files": 6,
+    "wiki_file": "src/google/adk/artifacts/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/auth",
+    "tier": "code",
+    "files": 26,
+    "code_files": 26,
+    "wiki_file": "src/google/adk/auth/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/auth/credential_service",
+    "tier": "code",
+    "files": 4,
+    "code_files": 4,
+    "wiki_file": "src/google/adk/auth/credential_service/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/auth/exchanger",
+    "tier": "code",
+    "files": 4,
+    "code_files": 4,
+    "wiki_file": "src/google/adk/auth/exchanger/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/auth/refresher",
+    "tier": "code",
+    "files": 4,
+    "code_files": 4,
+    "wiki_file": "src/google/adk/auth/refresher/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/cli",
+    "tier": "code",
+    "files": 172,
+    "code_files": 167,
+    "wiki_file": "src/google/adk/cli/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/cli/_telemetry",
+    "tier": "code",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "src/google/adk/cli/_telemetry/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/cli/browser",
+    "tier": "code",
+    "files": 112,
+    "code_files": 108,
+    "wiki_file": "src/google/adk/cli/browser/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/cli/browser/assets",
+    "tier": "code",
+    "files": 2,
+    "code_files": 1,
+    "wiki_file": "src/google/adk/cli/browser/assets/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/cli/conformance",
+    "tier": "tests",
+    "files": 9,
+    "code_files": 9,
+    "wiki_file": "src/google/adk/cli/conformance/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/cli/deployers",
+    "tier": "code",
+    "files": 7,
+    "code_files": 6,
+    "wiki_file": "src/google/adk/cli/deployers/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/cli/plugins",
+    "tier": "code",
+    "files": 4,
+    "code_files": 4,
+    "wiki_file": "src/google/adk/cli/plugins/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/cli/utils",
+    "tier": "code",
+    "files": 20,
+    "code_files": 20,
+    "wiki_file": "src/google/adk/cli/utils/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/code_executors",
+    "tier": "code",
+    "files": 10,
+    "code_files": 10,
+    "wiki_file": "src/google/adk/code_executors/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/dependencies",
+    "tier": "code",
+    "files": 8,
+    "code_files": 8,
+    "wiki_file": "src/google/adk/dependencies/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/environment",
+    "tier": "code",
+    "files": 4,
+    "code_files": 4,
+    "wiki_file": "src/google/adk/environment/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/errors",
+    "tier": "code",
+    "files": 9,
+    "code_files": 9,
+    "wiki_file": "src/google/adk/errors/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/evaluation",
+    "tier": "code",
+    "files": 66,
+    "code_files": 66,
+    "wiki_file": "src/google/adk/evaluation/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/evaluation/simulation",
+    "tier": "code",
+    "files": 12,
+    "code_files": 12,
+    "wiki_file": "src/google/adk/evaluation/simulation/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/events",
+    "tier": "code",
+    "files": 12,
+    "code_files": 12,
+    "wiki_file": "src/google/adk/events/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/examples",
+    "tier": "code",
+    "files": 5,
+    "code_files": 5,
+    "wiki_file": "src/google/adk/examples/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/features",
+    "tier": "code",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "src/google/adk/features/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/flows",
+    "tier": "code",
+    "files": 54,
+    "code_files": 54,
+    "wiki_file": "src/google/adk/flows/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/flows/llm_flows",
+    "tier": "code",
+    "files": 53,
+    "code_files": 53,
+    "wiki_file": "src/google/adk/flows/llm_flows/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/flows/llm_flows/context",
+    "tier": "code",
+    "files": 6,
+    "code_files": 6,
+    "wiki_file": "src/google/adk/flows/llm_flows/context/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/flows/llm_flows/core",
+    "tier": "code",
+    "files": 6,
+    "code_files": 6,
+    "wiki_file": "src/google/adk/flows/llm_flows/core/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/flows/llm_flows/extensions",
+    "tier": "code",
+    "files": 4,
+    "code_files": 4,
+    "wiki_file": "src/google/adk/flows/llm_flows/extensions/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/flows/llm_flows/prompt",
+    "tier": "code",
+    "files": 6,
+    "code_files": 6,
+    "wiki_file": "src/google/adk/flows/llm_flows/prompt/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/flows/llm_flows/tools",
+    "tier": "code",
+    "files": 11,
+    "code_files": 11,
+    "wiki_file": "src/google/adk/flows/llm_flows/tools/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations",
+    "tier": "code",
+    "files": 149,
+    "code_files": 112,
+    "wiki_file": "src/google/adk/integrations/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/agent_identity",
+    "tier": "code",
+    "files": 6,
+    "code_files": 5,
+    "wiki_file": "src/google/adk/integrations/agent_identity/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/agent_registry",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "src/google/adk/integrations/agent_registry/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/api_registry",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "src/google/adk/integrations/api_registry/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/bigquery",
+    "tier": "code",
+    "files": 39,
+    "code_files": 11,
+    "wiki_file": "src/google/adk/integrations/bigquery/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/bigquery/skills/bigquery-ai-ml",
+    "tier": "docs",
+    "files": 22,
+    "code_files": 0,
+    "wiki_file": "src/google/adk/integrations/bigquery/skills/bigquery-ai-ml/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/bigquery/skills/bigquery-ai-ml/references",
+    "tier": "docs",
+    "files": 21,
+    "code_files": 0,
+    "wiki_file": "src/google/adk/integrations/bigquery/skills/bigquery-ai-ml/references/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/bigquery/skills/bigquery-graph",
+    "tier": "docs",
+    "files": 6,
+    "code_files": 0,
+    "wiki_file": "src/google/adk/integrations/bigquery/skills/bigquery-graph/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/bigquery/skills/bigquery-graph/references",
+    "tier": "docs",
+    "files": 5,
+    "code_files": 0,
+    "wiki_file": "src/google/adk/integrations/bigquery/skills/bigquery-graph/references/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/bigquery/skills/bigquery-graph/references/graph_schema",
+    "tier": "docs",
+    "files": 4,
+    "code_files": 0,
+    "wiki_file": "src/google/adk/integrations/bigquery/skills/bigquery-graph/references/graph_schema/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/cloud_run",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "src/google/adk/integrations/cloud_run/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/crewai",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "src/google/adk/integrations/crewai/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/daytona",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "src/google/adk/integrations/daytona/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/discovery_engine",
+    "tier": "code",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "src/google/adk/integrations/discovery_engine/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/e2b",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "src/google/adk/integrations/e2b/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/eleven_labs",
+    "tier": "code",
+    "files": 5,
+    "code_files": 4,
+    "wiki_file": "src/google/adk/integrations/eleven_labs/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/eventarc",
+    "tier": "code",
+    "files": 6,
+    "code_files": 6,
+    "wiki_file": "src/google/adk/integrations/eventarc/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/firestore",
+    "tier": "code",
+    "files": 4,
+    "code_files": 4,
+    "wiki_file": "src/google/adk/integrations/firestore/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/fsspec",
+    "tier": "code",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "src/google/adk/integrations/fsspec/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/gcs",
+    "tier": "code",
+    "files": 8,
+    "code_files": 8,
+    "wiki_file": "src/google/adk/integrations/gcs/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/google_maps",
+    "tier": "code",
+    "files": 7,
+    "code_files": 6,
+    "wiki_file": "src/google/adk/integrations/google_maps/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/langchain",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "src/google/adk/integrations/langchain/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/livekit",
+    "tier": "code",
+    "files": 8,
+    "code_files": 7,
+    "wiki_file": "src/google/adk/integrations/livekit/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/model_armor",
+    "tier": "code",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "src/google/adk/integrations/model_armor/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/mongodb",
+    "tier": "code",
+    "files": 8,
+    "code_files": 7,
+    "wiki_file": "src/google/adk/integrations/mongodb/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/oci",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "src/google/adk/integrations/oci/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/openai",
+    "tier": "code",
+    "files": 6,
+    "code_files": 5,
+    "wiki_file": "src/google/adk/integrations/openai/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/opensandbox",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "src/google/adk/integrations/opensandbox/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/parameter_manager",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "src/google/adk/integrations/parameter_manager/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/redis",
+    "tier": "code",
+    "files": 4,
+    "code_files": 3,
+    "wiki_file": "src/google/adk/integrations/redis/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/secret_manager",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "src/google/adk/integrations/secret_manager/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/skill_registry",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "src/google/adk/integrations/skill_registry/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/slack",
+    "tier": "code",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "src/google/adk/integrations/slack/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/teams",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "src/google/adk/integrations/teams/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/typesafe",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "src/google/adk/integrations/typesafe/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/integrations/vmaas",
+    "tier": "code",
+    "files": 5,
+    "code_files": 5,
+    "wiki_file": "src/google/adk/integrations/vmaas/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/labs",
+    "tier": "code",
+    "files": 15,
+    "code_files": 12,
+    "wiki_file": "src/google/adk/labs/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/labs/antigravity",
+    "tier": "code",
+    "files": 6,
+    "code_files": 5,
+    "wiki_file": "src/google/adk/labs/antigravity/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/labs/classifiers",
+    "tier": "code",
+    "files": 5,
+    "code_files": 5,
+    "wiki_file": "src/google/adk/labs/classifiers/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/labs/openai",
+    "tier": "code",
+    "files": 2,
+    "code_files": 1,
+    "wiki_file": "src/google/adk/labs/openai/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/live",
+    "tier": "code",
+    "files": 19,
+    "code_files": 19,
+    "wiki_file": "src/google/adk/live/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/memory",
+    "tier": "code",
+    "files": 8,
+    "code_files": 8,
+    "wiki_file": "src/google/adk/memory/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/models",
+    "tier": "code",
+    "files": 21,
+    "code_files": 21,
+    "wiki_file": "src/google/adk/models/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/optimization",
+    "tier": "code",
+    "files": 9,
+    "code_files": 9,
+    "wiki_file": "src/google/adk/optimization/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/planners",
+    "tier": "code",
+    "files": 4,
+    "code_files": 4,
+    "wiki_file": "src/google/adk/planners/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/platform",
+    "tier": "code",
+    "files": 5,
+    "code_files": 5,
+    "wiki_file": "src/google/adk/platform/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/plugins",
+    "tier": "code",
+    "files": 21,
+    "code_files": 18,
+    "wiki_file": "src/google/adk/plugins/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/plugins/bigquery_agent_analytics_sql",
+    "tier": "data",
+    "files": 3,
+    "code_files": 0,
+    "wiki_file": "src/google/adk/plugins/bigquery_agent_analytics_sql/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/sessions",
+    "tier": "code",
+    "files": 21,
+    "code_files": 20,
+    "wiki_file": "src/google/adk/sessions/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/sessions/migration",
+    "tier": "code",
+    "files": 5,
+    "code_files": 4,
+    "wiki_file": "src/google/adk/sessions/migration/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/sessions/schemas",
+    "tier": "code",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "src/google/adk/sessions/schemas/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/skills",
+    "tier": "code",
+    "files": 6,
+    "code_files": 5,
+    "wiki_file": "src/google/adk/skills/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/telemetry",
+    "tier": "code",
+    "files": 23,
+    "code_files": 23,
+    "wiki_file": "src/google/adk/telemetry/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/tools",
+    "tier": "code",
+    "files": 174,
+    "code_files": 174,
+    "wiki_file": "src/google/adk/tools/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/tools/agent_simulator",
+    "tier": "code",
+    "files": 10,
+    "code_files": 10,
+    "wiki_file": "src/google/adk/tools/agent_simulator/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/tools/agent_simulator/strategies",
+    "tier": "code",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "src/google/adk/tools/agent_simulator/strategies/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/tools/apihub_tool",
+    "tier": "code",
+    "files": 5,
+    "code_files": 5,
+    "wiki_file": "src/google/adk/tools/apihub_tool/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/tools/apihub_tool/clients",
+    "tier": "code",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "src/google/adk/tools/apihub_tool/clients/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/tools/application_integration_tool",
+    "tier": "code",
+    "files": 5,
+    "code_files": 5,
+    "wiki_file": "src/google/adk/tools/application_integration_tool/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/tools/application_integration_tool/clients",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "src/google/adk/tools/application_integration_tool/clients/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/tools/bigquery",
+    "tier": "code",
+    "files": 10,
+    "code_files": 10,
+    "wiki_file": "src/google/adk/tools/bigquery/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/tools/bigtable",
+    "tier": "code",
+    "files": 7,
+    "code_files": 7,
+    "wiki_file": "src/google/adk/tools/bigtable/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/tools/computer_use",
+    "tier": "code",
+    "files": 4,
+    "code_files": 4,
+    "wiki_file": "src/google/adk/tools/computer_use/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/tools/data_agent",
+    "tier": "code",
+    "files": 5,
+    "code_files": 5,
+    "wiki_file": "src/google/adk/tools/data_agent/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/tools/environment",
+    "tier": "code",
+    "files": 9,
+    "code_files": 9,
+    "wiki_file": "src/google/adk/tools/environment/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/tools/environment_simulation",
+    "tier": "code",
+    "files": 10,
+    "code_files": 10,
+    "wiki_file": "src/google/adk/tools/environment_simulation/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/tools/environment_simulation/strategies",
+    "tier": "code",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "src/google/adk/tools/environment_simulation/strategies/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/tools/google_api_tool",
+    "tier": "code",
+    "files": 5,
+    "code_files": 5,
+    "wiki_file": "src/google/adk/tools/google_api_tool/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/tools/mcp_tool",
+    "tier": "code",
+    "files": 7,
+    "code_files": 7,
+    "wiki_file": "src/google/adk/tools/mcp_tool/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/tools/model_consult",
+    "tier": "code",
+    "files": 7,
+    "code_files": 7,
+    "wiki_file": "src/google/adk/tools/model_consult/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/tools/openapi_tool",
+    "tier": "code",
+    "files": 16,
+    "code_files": 16,
+    "wiki_file": "src/google/adk/tools/openapi_tool/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/tools/openapi_tool/auth",
+    "tier": "code",
+    "files": 7,
+    "code_files": 7,
+    "wiki_file": "src/google/adk/tools/openapi_tool/auth/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/tools/openapi_tool/auth/credential_exchangers",
+    "tier": "code",
+    "files": 5,
+    "code_files": 5,
+    "wiki_file": "src/google/adk/tools/openapi_tool/auth/credential_exchangers/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/tools/openapi_tool/common",
+    "tier": "code",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "src/google/adk/tools/openapi_tool/common/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/tools/openapi_tool/openapi_spec_parser",
+    "tier": "code",
+    "files": 6,
+    "code_files": 6,
+    "wiki_file": "src/google/adk/tools/openapi_tool/openapi_spec_parser/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/tools/pubsub",
+    "tier": "code",
+    "files": 6,
+    "code_files": 6,
+    "wiki_file": "src/google/adk/tools/pubsub/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/tools/retrieval",
+    "tier": "code",
+    "files": 5,
+    "code_files": 5,
+    "wiki_file": "src/google/adk/tools/retrieval/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/tools/spanner",
+    "tier": "code",
+    "files": 11,
+    "code_files": 11,
+    "wiki_file": "src/google/adk/tools/spanner/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/tools/tool_args_matcher",
+    "tier": "code",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "src/google/adk/tools/tool_args_matcher/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/utils",
+    "tier": "code",
+    "files": 36,
+    "code_files": 36,
+    "wiki_file": "src/google/adk/utils/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/workflow",
+    "tier": "code",
+    "files": 29,
+    "code_files": 29,
+    "wiki_file": "src/google/adk/workflow/WIKI.md"
+  },
+  {
+    "path": "src/google/adk/workflow/utils",
+    "tier": "code",
+    "files": 11,
+    "code_files": 11,
+    "wiki_file": "src/google/adk/workflow/utils/WIKI.md"
+  },
+  {
+    "path": "tests",
+    "tier": "tests",
+    "files": 977,
+    "code_files": 864,
+    "wiki_file": "tests/WIKI.md"
+  },
+  {
+    "path": "tests/benchmarks",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "tests/benchmarks/WIKI.md"
+  },
+  {
+    "path": "tests/integration",
+    "tier": "tests",
+    "files": 90,
+    "code_files": 60,
+    "wiki_file": "tests/integration/WIKI.md"
+  },
+  {
+    "path": "tests/integration/fixture",
+    "tier": "tests",
+    "files": 54,
+    "code_files": 26,
+    "wiki_file": "tests/integration/fixture/WIKI.md"
+  },
+  {
+    "path": "tests/integration/fixture/agent_with_config",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "tests/integration/fixture/agent_with_config/WIKI.md"
+  },
+  {
+    "path": "tests/integration/fixture/bigquery_agent",
+    "tier": "tests",
+    "files": 5,
+    "code_files": 2,
+    "wiki_file": "tests/integration/fixture/bigquery_agent/WIKI.md"
+  },
+  {
+    "path": "tests/integration/fixture/callback_agent",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "tests/integration/fixture/callback_agent/WIKI.md"
+  },
+  {
+    "path": "tests/integration/fixture/context_update_test",
+    "tier": "tests",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "tests/integration/fixture/context_update_test/WIKI.md"
+  },
+  {
+    "path": "tests/integration/fixture/context_variable_agent",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "tests/integration/fixture/context_variable_agent/WIKI.md"
+  },
+  {
+    "path": "tests/integration/fixture/ecommerce_customer_service_agent",
+    "tier": "tests",
+    "files": 4,
+    "code_files": 2,
+    "wiki_file": "tests/integration/fixture/ecommerce_customer_service_agent/WIKI.md"
+  },
+  {
+    "path": "tests/integration/fixture/flow_complex_spark",
+    "tier": "tests",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "tests/integration/fixture/flow_complex_spark/WIKI.md"
+  },
+  {
+    "path": "tests/integration/fixture/hello_world_agent",
+    "tier": "tests",
+    "files": 4,
+    "code_files": 2,
+    "wiki_file": "tests/integration/fixture/hello_world_agent/WIKI.md"
+  },
+  {
+    "path": "tests/integration/fixture/hello_world_agent_async",
+    "tier": "tests",
+    "files": 4,
+    "code_files": 2,
+    "wiki_file": "tests/integration/fixture/hello_world_agent_async/WIKI.md"
+  },
+  {
+    "path": "tests/integration/fixture/home_automation_agent",
+    "tier": "tests",
+    "files": 15,
+    "code_files": 3,
+    "wiki_file": "tests/integration/fixture/home_automation_agent/WIKI.md"
+  },
+  {
+    "path": "tests/integration/fixture/home_automation_agent/test_files",
+    "tier": "tests",
+    "files": 10,
+    "code_files": 1,
+    "wiki_file": "tests/integration/fixture/home_automation_agent/test_files/WIKI.md"
+  },
+  {
+    "path": "tests/integration/fixture/home_automation_agent/test_files/custom_metrics",
+    "tier": "tests",
+    "files": 3,
+    "code_files": 1,
+    "wiki_file": "tests/integration/fixture/home_automation_agent/test_files/custom_metrics/WIKI.md"
+  },
+  {
+    "path": "tests/integration/fixture/home_automation_agent/test_files/memorizing_past_events",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 0,
+    "wiki_file": "tests/integration/fixture/home_automation_agent/test_files/memorizing_past_events/WIKI.md"
+  },
+  {
+    "path": "tests/integration/fixture/tool_agent",
+    "tier": "tests",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "tests/integration/fixture/tool_agent/WIKI.md"
+  },
+  {
+    "path": "tests/integration/fixture/tool_agent/files",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "tests/integration/fixture/tool_agent/files/WIKI.md"
+  },
+  {
+    "path": "tests/integration/fixture/trip_planner_agent",
+    "tier": "tests",
+    "files": 6,
+    "code_files": 2,
+    "wiki_file": "tests/integration/fixture/trip_planner_agent/WIKI.md"
+  },
+  {
+    "path": "tests/integration/fixture/trip_planner_agent/test_files",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 0,
+    "wiki_file": "tests/integration/fixture/trip_planner_agent/test_files/WIKI.md"
+  },
+  {
+    "path": "tests/integration/integrations/agent_identity",
+    "tier": "tests",
+    "files": 5,
+    "code_files": 4,
+    "wiki_file": "tests/integration/integrations/agent_identity/WIKI.md"
+  },
+  {
+    "path": "tests/integration/integrations/oci",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 1,
+    "wiki_file": "tests/integration/integrations/oci/WIKI.md"
+  },
+  {
+    "path": "tests/integration/integrations/openai",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "tests/integration/integrations/openai/WIKI.md"
+  },
+  {
+    "path": "tests/integration/integrations/vmaas",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 1,
+    "wiki_file": "tests/integration/integrations/vmaas/WIKI.md"
+  },
+  {
+    "path": "tests/integration/models",
+    "tier": "tests",
+    "files": 5,
+    "code_files": 5,
+    "wiki_file": "tests/integration/models/WIKI.md"
+  },
+  {
+    "path": "tests/integration/tools",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 1,
+    "wiki_file": "tests/integration/tools/WIKI.md"
+  },
+  {
+    "path": "tests/integration/utils",
+    "tier": "tests",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "tests/integration/utils/WIKI.md"
+  },
+  {
+    "path": "tests/remote/triggers",
+    "tier": "tests",
+    "files": 14,
+    "code_files": 5,
+    "wiki_file": "tests/remote/triggers/WIKI.md"
+  },
+  {
+    "path": "tests/remote/triggers/terraform",
+    "tier": "tests",
+    "files": 7,
+    "code_files": 0,
+    "wiki_file": "tests/remote/triggers/terraform/WIKI.md"
+  },
+  {
+    "path": "tests/remote/triggers/test_agent",
+    "tier": "tests",
+    "files": 3,
+    "code_files": 2,
+    "wiki_file": "tests/remote/triggers/test_agent/WIKI.md"
+  },
+  {
+    "path": "tests/unittests",
+    "tier": "tests",
+    "files": 870,
+    "code_files": 796,
+    "wiki_file": "tests/unittests/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/a2a",
+    "tier": "tests",
+    "files": 29,
+    "code_files": 29,
+    "wiki_file": "tests/unittests/a2a/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/a2a/agent",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "tests/unittests/a2a/agent/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/a2a/converters",
+    "tier": "tests",
+    "files": 9,
+    "code_files": 9,
+    "wiki_file": "tests/unittests/a2a/converters/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/a2a/executor",
+    "tier": "tests",
+    "files": 5,
+    "code_files": 5,
+    "wiki_file": "tests/unittests/a2a/executor/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/a2a/integration",
+    "tier": "tests",
+    "files": 5,
+    "code_files": 5,
+    "wiki_file": "tests/unittests/a2a/integration/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/a2a/logs",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "tests/unittests/a2a/logs/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/a2a/utils",
+    "tier": "tests",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "tests/unittests/a2a/utils/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/agents",
+    "tier": "tests",
+    "files": 37,
+    "code_files": 37,
+    "wiki_file": "tests/unittests/agents/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/agents/llm",
+    "tier": "tests",
+    "files": 4,
+    "code_files": 4,
+    "wiki_file": "tests/unittests/agents/llm/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/agents/llm/task",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "tests/unittests/agents/llm/task/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/apps",
+    "tier": "tests",
+    "files": 7,
+    "code_files": 7,
+    "wiki_file": "tests/unittests/apps/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/artifacts",
+    "tier": "tests",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "tests/unittests/artifacts/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/auth",
+    "tier": "tests",
+    "files": 23,
+    "code_files": 23,
+    "wiki_file": "tests/unittests/auth/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/auth/credential_service",
+    "tier": "tests",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "tests/unittests/auth/credential_service/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/auth/exchanger",
+    "tier": "tests",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "tests/unittests/auth/exchanger/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/auth/refresher",
+    "tier": "tests",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "tests/unittests/auth/refresher/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/cli",
+    "tier": "tests",
+    "files": 54,
+    "code_files": 54,
+    "wiki_file": "tests/unittests/cli/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/cli/_telemetry",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "tests/unittests/cli/_telemetry/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/cli/conformance",
+    "tier": "tests",
+    "files": 7,
+    "code_files": 7,
+    "wiki_file": "tests/unittests/cli/conformance/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/cli/deployers",
+    "tier": "tests",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "tests/unittests/cli/deployers/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/cli/plugins",
+    "tier": "tests",
+    "files": 4,
+    "code_files": 4,
+    "wiki_file": "tests/unittests/cli/plugins/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/cli/utils",
+    "tier": "tests",
+    "files": 21,
+    "code_files": 21,
+    "wiki_file": "tests/unittests/cli/utils/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/code_executors",
+    "tier": "tests",
+    "files": 9,
+    "code_files": 9,
+    "wiki_file": "tests/unittests/code_executors/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/dependencies",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 1,
+    "wiki_file": "tests/unittests/dependencies/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/environment",
+    "tier": "tests",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "tests/unittests/environment/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/evaluation",
+    "tier": "tests",
+    "files": 55,
+    "code_files": 55,
+    "wiki_file": "tests/unittests/evaluation/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/evaluation/simulation",
+    "tier": "tests",
+    "files": 12,
+    "code_files": 12,
+    "wiki_file": "tests/unittests/evaluation/simulation/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/events",
+    "tier": "tests",
+    "files": 10,
+    "code_files": 10,
+    "wiki_file": "tests/unittests/events/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/examples",
+    "tier": "tests",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "tests/unittests/examples/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/features",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "tests/unittests/features/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/flows",
+    "tier": "tests",
+    "files": 71,
+    "code_files": 71,
+    "wiki_file": "tests/unittests/flows/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/flows/llm_flows",
+    "tier": "tests",
+    "files": 70,
+    "code_files": 70,
+    "wiki_file": "tests/unittests/flows/llm_flows/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/flows/llm_flows/context",
+    "tier": "tests",
+    "files": 11,
+    "code_files": 11,
+    "wiki_file": "tests/unittests/flows/llm_flows/context/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/flows/llm_flows/core",
+    "tier": "tests",
+    "files": 6,
+    "code_files": 6,
+    "wiki_file": "tests/unittests/flows/llm_flows/core/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/flows/llm_flows/extensions",
+    "tier": "tests",
+    "files": 5,
+    "code_files": 5,
+    "wiki_file": "tests/unittests/flows/llm_flows/extensions/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/flows/llm_flows/prompt",
+    "tier": "tests",
+    "files": 5,
+    "code_files": 5,
+    "wiki_file": "tests/unittests/flows/llm_flows/prompt/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/flows/llm_flows/tools",
+    "tier": "tests",
+    "files": 17,
+    "code_files": 17,
+    "wiki_file": "tests/unittests/flows/llm_flows/tools/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations",
+    "tier": "tests",
+    "files": 88,
+    "code_files": 87,
+    "wiki_file": "tests/unittests/integrations/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations/agent_identity",
+    "tier": "tests",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "tests/unittests/integrations/agent_identity/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations/agent_registry",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "tests/unittests/integrations/agent_registry/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations/api_registry",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "tests/unittests/integrations/api_registry/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations/bigquery",
+    "tier": "tests",
+    "files": 11,
+    "code_files": 10,
+    "wiki_file": "tests/unittests/integrations/bigquery/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations/bigquery/test_data",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "tests/unittests/integrations/bigquery/test_data/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations/cloud_run",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 1,
+    "wiki_file": "tests/unittests/integrations/cloud_run/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations/crewai",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 1,
+    "wiki_file": "tests/unittests/integrations/crewai/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations/daytona",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 1,
+    "wiki_file": "tests/unittests/integrations/daytona/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations/discovery_engine",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 1,
+    "wiki_file": "tests/unittests/integrations/discovery_engine/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations/e2b",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 1,
+    "wiki_file": "tests/unittests/integrations/e2b/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations/eleven_labs",
+    "tier": "tests",
+    "files": 4,
+    "code_files": 4,
+    "wiki_file": "tests/unittests/integrations/eleven_labs/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations/eventarc",
+    "tier": "tests",
+    "files": 6,
+    "code_files": 6,
+    "wiki_file": "tests/unittests/integrations/eventarc/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations/firestore",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "tests/unittests/integrations/firestore/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations/fsspec",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "tests/unittests/integrations/fsspec/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations/gcs",
+    "tier": "tests",
+    "files": 7,
+    "code_files": 7,
+    "wiki_file": "tests/unittests/integrations/gcs/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations/google_maps",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "tests/unittests/integrations/google_maps/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations/langchain",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 1,
+    "wiki_file": "tests/unittests/integrations/langchain/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations/livekit",
+    "tier": "tests",
+    "files": 6,
+    "code_files": 6,
+    "wiki_file": "tests/unittests/integrations/livekit/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations/model_armor",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "tests/unittests/integrations/model_armor/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations/mongodb",
+    "tier": "tests",
+    "files": 7,
+    "code_files": 7,
+    "wiki_file": "tests/unittests/integrations/mongodb/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations/oci",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 1,
+    "wiki_file": "tests/unittests/integrations/oci/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations/openai",
+    "tier": "tests",
+    "files": 6,
+    "code_files": 6,
+    "wiki_file": "tests/unittests/integrations/openai/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations/opensandbox",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 1,
+    "wiki_file": "tests/unittests/integrations/opensandbox/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations/parameter_manager",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "tests/unittests/integrations/parameter_manager/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations/redis",
+    "tier": "tests",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "tests/unittests/integrations/redis/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations/secret_manager",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "tests/unittests/integrations/secret_manager/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations/skill_registry",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 1,
+    "wiki_file": "tests/unittests/integrations/skill_registry/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations/slack",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 1,
+    "wiki_file": "tests/unittests/integrations/slack/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations/teams",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 1,
+    "wiki_file": "tests/unittests/integrations/teams/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations/typesafe",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "tests/unittests/integrations/typesafe/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/integrations/vmaas",
+    "tier": "tests",
+    "files": 5,
+    "code_files": 5,
+    "wiki_file": "tests/unittests/integrations/vmaas/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/labs",
+    "tier": "tests",
+    "files": 12,
+    "code_files": 12,
+    "wiki_file": "tests/unittests/labs/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/labs/antigravity",
+    "tier": "tests",
+    "files": 4,
+    "code_files": 4,
+    "wiki_file": "tests/unittests/labs/antigravity/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/labs/classifiers",
+    "tier": "tests",
+    "files": 5,
+    "code_files": 5,
+    "wiki_file": "tests/unittests/labs/classifiers/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/labs/openai",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "tests/unittests/labs/openai/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/live",
+    "tier": "tests",
+    "files": 19,
+    "code_files": 19,
+    "wiki_file": "tests/unittests/live/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/memory",
+    "tier": "tests",
+    "files": 4,
+    "code_files": 4,
+    "wiki_file": "tests/unittests/memory/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/models",
+    "tier": "tests",
+    "files": 21,
+    "code_files": 21,
+    "wiki_file": "tests/unittests/models/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/optimization",
+    "tier": "tests",
+    "files": 5,
+    "code_files": 5,
+    "wiki_file": "tests/unittests/optimization/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/planners",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "tests/unittests/planners/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/platform",
+    "tier": "tests",
+    "files": 4,
+    "code_files": 4,
+    "wiki_file": "tests/unittests/platform/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/plugins",
+    "tier": "tests",
+    "files": 19,
+    "code_files": 19,
+    "wiki_file": "tests/unittests/plugins/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/runners",
+    "tier": "tests",
+    "files": 7,
+    "code_files": 7,
+    "wiki_file": "tests/unittests/runners/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/scripts",
+    "tier": "tests",
+    "files": 6,
+    "code_files": 6,
+    "wiki_file": "tests/unittests/scripts/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/sessions",
+    "tier": "tests",
+    "files": 15,
+    "code_files": 15,
+    "wiki_file": "tests/unittests/sessions/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/sessions/migration",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "tests/unittests/sessions/migration/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/skills",
+    "tier": "tests",
+    "files": 4,
+    "code_files": 4,
+    "wiki_file": "tests/unittests/skills/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/streaming",
+    "tier": "tests",
+    "files": 7,
+    "code_files": 7,
+    "wiki_file": "tests/unittests/streaming/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/telemetry",
+    "tier": "tests",
+    "files": 114,
+    "code_files": 45,
+    "wiki_file": "tests/unittests/telemetry/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/telemetry/functional",
+    "tier": "tests",
+    "files": 13,
+    "code_files": 13,
+    "wiki_file": "tests/unittests/telemetry/functional/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/telemetry/functional/scenarios",
+    "tier": "tests",
+    "files": 8,
+    "code_files": 8,
+    "wiki_file": "tests/unittests/telemetry/functional/scenarios/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/telemetry/functional_goldens/agent",
+    "tier": "tests",
+    "files": 19,
+    "code_files": 0,
+    "wiki_file": "tests/unittests/telemetry/functional_goldens/agent/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/telemetry/functional_goldens/agent_tool",
+    "tier": "tests",
+    "files": 4,
+    "code_files": 0,
+    "wiki_file": "tests/unittests/telemetry/functional_goldens/agent_tool/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/telemetry/functional_goldens/conversational_agent_compaction",
+    "tier": "tests",
+    "files": 4,
+    "code_files": 0,
+    "wiki_file": "tests/unittests/telemetry/functional_goldens/conversational_agent_compaction/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/telemetry/functional_goldens/mcp",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 0,
+    "wiki_file": "tests/unittests/telemetry/functional_goldens/mcp/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/telemetry/functional_goldens/multi_agent",
+    "tier": "tests",
+    "files": 4,
+    "code_files": 0,
+    "wiki_file": "tests/unittests/telemetry/functional_goldens/multi_agent/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/telemetry/functional_goldens/nested_agents_in_workflow",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 0,
+    "wiki_file": "tests/unittests/telemetry/functional_goldens/nested_agents_in_workflow/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/telemetry/functional_goldens/node",
+    "tier": "tests",
+    "files": 10,
+    "code_files": 0,
+    "wiki_file": "tests/unittests/telemetry/functional_goldens/node/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/telemetry/functional_goldens/skill",
+    "tier": "tests",
+    "files": 11,
+    "code_files": 0,
+    "wiki_file": "tests/unittests/telemetry/functional_goldens/skill/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/telemetry/functional_goldens/streaming",
+    "tier": "tests",
+    "files": 10,
+    "code_files": 0,
+    "wiki_file": "tests/unittests/telemetry/functional_goldens/streaming/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/telemetry/functional_goldens/workflow_compaction",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 0,
+    "wiki_file": "tests/unittests/telemetry/functional_goldens/workflow_compaction/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/tools",
+    "tier": "tests",
+    "files": 138,
+    "code_files": 134,
+    "wiki_file": "tests/unittests/tools/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/tools/agent_simulator",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "tests/unittests/tools/agent_simulator/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/tools/apihub_tool",
+    "tier": "tests",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "tests/unittests/tools/apihub_tool/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/tools/apihub_tool/clients",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "tests/unittests/tools/apihub_tool/clients/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/tools/application_integration_tool",
+    "tier": "tests",
+    "files": 4,
+    "code_files": 4,
+    "wiki_file": "tests/unittests/tools/application_integration_tool/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/tools/application_integration_tool/clients",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "tests/unittests/tools/application_integration_tool/clients/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/tools/bigquery",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 0,
+    "wiki_file": "tests/unittests/tools/bigquery/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/tools/bigtable",
+    "tier": "tests",
+    "files": 6,
+    "code_files": 5,
+    "wiki_file": "tests/unittests/tools/bigtable/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/tools/computer_use",
+    "tier": "tests",
+    "files": 4,
+    "code_files": 4,
+    "wiki_file": "tests/unittests/tools/computer_use/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/tools/data_agent",
+    "tier": "tests",
+    "files": 2,
+    "code_files": 2,
+    "wiki_file": "tests/unittests/tools/data_agent/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/tools/environment",
+    "tier": "tests",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "tests/unittests/tools/environment/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/tools/environment_simulation",
+    "tier": "tests",
+    "files": 7,
+    "code_files": 7,
+    "wiki_file": "tests/unittests/tools/environment_simulation/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/tools/google_api_tool",
+    "tier": "tests",
+    "files": 5,
+    "code_files": 5,
+    "wiki_file": "tests/unittests/tools/google_api_tool/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/tools/mcp_tool",
+    "tier": "tests",
+    "files": 12,
+    "code_files": 12,
+    "wiki_file": "tests/unittests/tools/mcp_tool/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/tools/model_consult",
+    "tier": "tests",
+    "files": 6,
+    "code_files": 6,
+    "wiki_file": "tests/unittests/tools/model_consult/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/tools/openapi_tool/auth",
+    "tier": "tests",
+    "files": 5,
+    "code_files": 5,
+    "wiki_file": "tests/unittests/tools/openapi_tool/auth/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/tools/openapi_tool/auth/credential_exchangers",
+    "tier": "tests",
+    "files": 4,
+    "code_files": 4,
+    "wiki_file": "tests/unittests/tools/openapi_tool/auth/credential_exchangers/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/tools/openapi_tool/common",
+    "tier": "tests",
+    "files": 1,
+    "code_files": 1,
+    "wiki_file": "tests/unittests/tools/openapi_tool/common/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/tools/openapi_tool/openapi_spec_parser",
+    "tier": "tests",
+    "files": 6,
+    "code_files": 5,
+    "wiki_file": "tests/unittests/tools/openapi_tool/openapi_spec_parser/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/tools/pubsub",
+    "tier": "tests",
+    "files": 5,
+    "code_files": 5,
+    "wiki_file": "tests/unittests/tools/pubsub/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/tools/retrieval",
+    "tier": "tests",
+    "files": 5,
+    "code_files": 5,
+    "wiki_file": "tests/unittests/tools/retrieval/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/tools/spanner",
+    "tier": "tests",
+    "files": 12,
+    "code_files": 11,
+    "wiki_file": "tests/unittests/tools/spanner/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/tools/tool_args_matcher",
+    "tier": "tests",
+    "files": 3,
+    "code_files": 3,
+    "wiki_file": "tests/unittests/tools/tool_args_matcher/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/utils",
+    "tier": "tests",
+    "files": 34,
+    "code_files": 34,
+    "wiki_file": "tests/unittests/utils/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/workflow",
+    "tier": "tests",
+    "files": 50,
+    "code_files": 50,
+    "wiki_file": "tests/unittests/workflow/WIKI.md"
+  },
+  {
+    "path": "tests/unittests/workflow/utils",
+    "tier": "tests",
+    "files": 11,
+    "code_files": 11,
+    "wiki_file": "tests/unittests/workflow/utils/WIKI.md"
+  }
+]
